@@ -128,7 +128,7 @@ if(match ===false){return  res.status(401).json({ message: "Invalid credentials"
 
 
 
-
+//automatice firs from user into profine like in script frontend to backend bata send 
 
 router.get("/profile" ,authenticate ,(req,res)=>{
 res.json({user: req.user});
